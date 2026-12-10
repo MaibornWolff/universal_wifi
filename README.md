@@ -1,5 +1,7 @@
 # universal_wifi
 
+[![pub package](https://img.shields.io/pub/v/universal_wifi.svg)](https://pub.dev/packages/universal_wifi)
+
 Scan for and join WPA/WPA2-PSK Wi-Fi networks on Android, iOS and Windows with one API.
 
 iOS has no API to scan for Wi-Fi networks. To still find networks there, the package can listen for BLE advertisements
